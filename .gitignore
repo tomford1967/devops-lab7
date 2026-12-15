@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pdm-python
+.pdm-build/
+.pytest_cache/
+.env
+build/
+*.egg-info/
+.idea/
